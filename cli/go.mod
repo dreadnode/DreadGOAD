@@ -19,7 +19,7 @@ require (
 	github.com/aws/smithy-go v1.31.0
 	github.com/cowdogmoo/warpgate/v3 v3.2.1-0.20260812020456-d61652ca51b8
 	github.com/fatih/color v1.19.0
-	github.com/go-viper/mapstructure/v2 v2.5.0
+	github.com/go-viper/mapstructure/v2 v2.6.0
 	github.com/masterzen/winrm v0.0.0-20261203182748-da935e8e1142
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.1.0
